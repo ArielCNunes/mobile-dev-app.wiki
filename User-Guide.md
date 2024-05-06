@@ -12,5 +12,6 @@ In the first tab, which is the main page, the user is presented with a search ba
 * IMDB rating
 * Runtime
 * Genre
+
 T
 
