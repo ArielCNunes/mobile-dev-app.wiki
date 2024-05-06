@@ -14,5 +14,6 @@ In the first tab, which is the main page, the user is presented with a search ba
 * Genre
 
 The user will also see four buttons at the top just before the card. The four buttons are:
-* **More information (a question mark) -** this option
+* **More information (a 'question mark' icon) -** this option will take the user to another page within the app where there is more info about the movie such as the box office, the day the movie was released and most importantly the synopsis. There is also a back button on this page so the user can return to the main page.
+* **Trailer (a 'play' icon) -** This button will take the user to a YouTube search page where the title they have entered is there, all they need to do is to click on the video to watch the trailer.
 
