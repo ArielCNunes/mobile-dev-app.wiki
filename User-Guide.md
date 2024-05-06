@@ -14,5 +14,5 @@ In the first tab, which is the main page, the user is presented with a search ba
 * Genre
 
 The user will also see four buttons at the top just before the card. The four buttons are:
-* More information (a question mark) - this option
+* **More information (a question mark) -** this option
 
