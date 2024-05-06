@@ -1,7 +1,7 @@
 # Movie Search App - User Guide
 
 ## Intro
-This app is built to allow the user to look up movies/shows and get some quick information on them. The user can see a brief synopsis, who wrote it, how much money it made and so on. It also allows the user to watch the trailer, get more detailed info in the that movie's IMDB's webpage, and most importantly, **watchlist the movie/show.**
+This app is designed to allow the users to watchlist movies they intend to watch. The app will provide valuable information about the movie or show and allow the user to store a movie they like in a watchlist.
 
 ## Tab 1 - Movie Search
 In the first tab, which is the main page, the user is presented with a search bar. That's all they'll see until they search for something. Once the user enters a valid title and hits the search button, a card will come up. The card will come up consisting of:
