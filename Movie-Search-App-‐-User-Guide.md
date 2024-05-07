@@ -1,5 +1,3 @@
-# Movie Search App - User Guide
-
 ## Intro
 This app is designed to allow users to watchlist movies they intend to watch. The app will provide valuable information about the movie or show and allow the user to store a movie they like in a watchlist.
 
